@@ -1,0 +1,21 @@
+ministry,scheme_name,sector,be_crore,re_crore,actual_spend_crore,original_cost_crore,revised_cost_crore,delay_months,bottleneck_notes
+Ministry of Road Transport and Highways,Bharatmala Pariyojana Phase-I,Roads & Highways,145000.0,152000.0,138500.0,535000.0,685000.0,18,Land acquisition delays in 4 states and utility shifting bottlenecks along brownfield corridors
+Ministry of Railways,Dedicated Freight Corridor (Eastern & Western),Railways,42000.0,44500.0,39800.0,81459.0,124000.0,24,Right-of-way clearances near urban junctions and ROB/RUB construction delays
+Ministry of Defence,Border Roads Infrastructure (BRO Strategic Corridors),Defence & Border Infra,6500.0,7100.0,5950.0,18500.0,23400.0,14,High-altitude weather window constraints and rock-blasting environmental clearances
+Ministry of Jal Shakti,Jal Jeevan Mission (Har Ghar Jal),Water & Sanitation,70163.0,68000.0,48200.0,360000.0,415000.0,9,Slow SNA fund release in 6 states and delayed third-party inspection certifications
+Ministry of Rural Development,Pradhan Mantri Gram Sadak Yojana (PMGSY-III),Rural Infrastructure,19000.0,17500.0,13100.0,80250.0,88400.0,11,Contractor capacity constraints in LWE districts and aggregate material shortages
+Ministry of Housing and Urban Affairs,Smart Cities Mission,Urban Development,16000.0,14200.0,10400.0,48000.0,54500.0,15,ULB tender re-floats and delayed state matching share transfers
+Ministry of Housing and Urban Affairs,Metro Rail Projects (Phase-II & Regional Corridors),Urban Transit,23500.0,24800.0,21900.0,112000.0,134500.0,16,Underground tunneling geological surprises and rolling stock import lead times
+Ministry of Power,Revamped Distribution Sector Scheme (RDSS),Power & Energy,12050.0,10800.0,7600.0,97631.0,106000.0,13,Smart meter vendor onboarding delays and DISCOM financial pre-qualification hurdles
+Ministry of New and Renewable Energy,National Green Hydrogen Mission,Clean Energy,600.0,450.0,290.0,19744.0,20100.0,6,Electrolyzer manufacturing PLI bid evaluation and off-take agreement finalization
+Ministry of Ports Shipping and Waterways,Sagarmala Port Modernization Programme,Ports & Logistics,3800.0,3950.0,3420.0,42000.0,47800.0,10,CRZ coastal regulatory clearances and dredging contractor mobilization
+Ministry of Civil Aviation,UDAN Regional Connectivity & Airport Upgradation,Aviation,2100.0,2350.0,1980.0,14500.0,16200.0,8,State government land handover for greenfield heliports and AAI radar procurement
+Ministry of Communications,BharatNet Phase-III Optical Fiber Rollout,Telecom & Digital Infra,11500.0,9800.0,6850.0,65000.0,74200.0,19,Right-of-way permissions from forest departments and trenching contract variations
+Ministry of Coal,First Mile Connectivity & Rail Evacuation Projects,Mining & Logistics,4500.0,4600.0,4150.0,18000.0,19800.0,5,On-track execution; minor conveyor belt commissioning lag at 2 pitheads
+Ministry of Health and Family Welfare,PM-ABHIM Health Infrastructure Mission,Social Infrastructure,6400.0,5800.0,4250.0,64180.0,69500.0,12,District hospital site identification and CPWD/state PWD DPR approval lag
+Ministry of Education,PM SHRI Schools & Higher Ed Capital Grants,Social Infrastructure,5200.0,5100.0,4680.0,27360.0,28100.0,4,Smooth utilization; minor state-level PFMS mapping delays
+Ministry of Railways,High-Speed Rail Corridor (Mumbai-Ahmedabad),Railways,25000.0,27500.0,24800.0,108000.0,165000.0,30,Initial land acquisition in Maharashtra and steel girder fabrication cost escalation
+Ministry of Road Transport and Highways,National Highway Logistics Parks (MMLPs),Roads & Highways,3200.0,2900.0,2100.0,16500.0,19800.0,14,PPP concessionaire financial closure delays and rail spur connectivity approvals
+Ministry of Petroleum and Natural Gas,North East Natural Gas Pipeline Grid,Energy & Pipelines,2800.0,2950.0,2550.0,9265.0,11400.0,12,Monsoon landslides in hilly terrain and river-crossing HDD rig mobilization
+Ministry of Electronics and IT,IndiaAI & Semiconductor Fab Infrastructure Support,Tech Infrastructure,6900.0,6400.0,4950.0,76000.0,78500.0,7,Milestone-linked disbursement awaiting fab cleanroom equipment installation
+Ministry of Water Resources,Polavaram & Ken-Betwa River Interlinking,Water & Irrigation,9500.0,8900.0,6900.0,55548.0,71200.0,22,Rehabilitation and resettlement (R&R) package revisions and dam spillway redesign

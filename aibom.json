@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "compliance": [
+    "CERT-In AI Security Auditing Guidelines (Nov 2026)",
+    "DPDP Act 2023"
+  ],
+  "python_version": "3.15.2",
+  "packages": {
+    "streamlit": "1.67.0",
+    "pandas": "3.1.1",
+    "openai": "3.60.0",
+    "python-dotenv": "1.2.4"
+  },
+  "models": {
+    "offline_fallback": {
+      "id": "offline-deterministic-v1",
+      "type": "rule-based-deterministic",
+      "egress": "none"
+    },
+    "llm_configurable": {
+      "env_model_var": "OPENAI_MODEL",
+      "default": "gpt-4o-mini",
+      "airgap_localhost_only": true
+    }
+  }
+}
